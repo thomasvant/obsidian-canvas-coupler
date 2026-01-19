@@ -1,0 +1,11 @@
+{
+	"id": "canvas-coupler",
+	"name": "Canvas Coupler",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Allows you to create and couple a Canvas to a Markdown file, continuously syncing the name and directory.",
+	"author": "Obsidian",
+	"authorUrl": "https://obsidian.md",
+	"fundingUrl": "https://obsidian.md/pricing",
+	"isDesktopOnly": false
+}
